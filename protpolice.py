@@ -675,5 +675,4 @@ elif page == "🩸 Iron Police Inspector":
             Iron Police does **not only calculate iron content**.
 
             It also estimates how favourable the meal environment is for iron absorption.
-            """
-                )
+            """) 
