@@ -185,6 +185,7 @@ notes = {
     "lentils canned": "🥫 One can drained ≈ 240 g",
     "kidney beans canned": "🥫 One can drained ≈ 240 g",
     "black beans canned": "🥫 One can drained ≈ 240 g",
+    "olive oil": "🫒 One tablespoon ≈ 15 g",
 }
 
 iron_rich_foods = {
